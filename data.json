@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:52",
+ "updated": "2026-12-04T15:02",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -180,9 +180,9 @@
     {
      "price": null,
      "unit": null,
-     "disc": 40,
+     "disc": null,
      "est_price": null,
-     "mode": "live",
+     "mode": "est",
      "per_piece": null,
      "last": "2026-12-03",
      "next": "2027-01-03",
