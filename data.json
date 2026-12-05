@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:50",
+ "updated": "2026-12-05T14:47",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -657,9 +657,9 @@
    "metro": "Новогиреево",
    "blocks": [
     {
-     "price": 1990,
+     "price": 2290,
      "unit": "кг",
-     "disc": 20,
+     "disc": 8,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
