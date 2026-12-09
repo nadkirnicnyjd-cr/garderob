@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:30",
+ "updated": "2026-12-09T15:35",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -1808,9 +1808,9 @@
    "metro": "Улица Горчакова",
    "blocks": [
     {
-     "price": 1200,
+     "price": 990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 18,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
