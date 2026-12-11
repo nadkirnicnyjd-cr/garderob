@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:28",
+ "updated": "2026-12-11T15:31",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -433,9 +433,9 @@
    "metro": "Варшавская",
    "blocks": [
     {
-     "price": 2290,
+     "price": 2490,
      "unit": "кг",
-     "disc": 34,
+     "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
