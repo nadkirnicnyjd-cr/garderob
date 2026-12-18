@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:54",
+ "updated": "2026-12-18T18:43",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -453,10 +453,10 @@
    "metro": "Жулебино",
    "blocks": [
     {
-     "price": null,
-     "unit": null,
-     "disc": 30,
-     "est_price": 2933,
+     "price": 4190,
+     "unit": "кг",
+     "disc": 0,
+     "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-12-14",
