@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:43",
+ "updated": "2026-12-19T10:25",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -14,8 +14,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -25,8 +25,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -36,8 +36,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -49,18 +49,18 @@
      "per_piece": null,
      "last": "2026-12-16",
      "next": "2027-01-16",
-     "days": 29
+     "days": 28
     },
     {
-     "price": 690,
+     "price": 490,
      "unit": "кг",
-     "disc": 30,
+     "disc": 51,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
+     "last": "2026-11-23",
+     "next": "2026-12-23",
+     "days": 4
     },
     {
      "price": 1490,
@@ -69,8 +69,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -89,8 +89,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -109,8 +109,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -120,8 +120,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -131,8 +131,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -142,8 +142,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -153,19 +153,19 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 3090,
      "unit": "кг",
-     "disc": 26,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -184,8 +184,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -198,26 +198,26 @@
    "metro": "Бауманская",
    "blocks": [
     {
-     "price": 4190,
+     "price": 3490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-12-16",
      "next": "2027-01-16",
-     "days": 29
+     "days": 28
     },
     {
-     "price": 5490,
+     "price": 4490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 18,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-12-16",
      "next": "2027-01-16",
-     "days": 29
+     "days": 28
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2C%20%D0%B4.32/2%20%D1%81%D1%82%D1%80.%202"
@@ -231,13 +231,13 @@
     {
      "price": 490,
      "unit": "кг",
-     "disc": 59,
+     "disc": 88,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-11-22",
      "next": "2026-12-22",
-     "days": 4
+     "days": 3
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%20%D0%B4.15%2C%20%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%202"
@@ -255,8 +255,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -277,7 +277,7 @@
      "per_piece": null,
      "last": "2026-12-16",
      "next": "2027-01-16",
-     "days": 29
+     "days": 28
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%2C%2017"
@@ -289,14 +289,14 @@
    "metro": "Братиславская",
    "blocks": [
     {
-     "price": 1390,
+     "price": 990,
      "unit": "кг",
-     "disc": 30,
+     "disc": 50,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -306,8 +306,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -320,47 +320,47 @@
    "metro": "Братиславская",
    "blocks": [
     {
-     "price": 3490,
+     "price": 2990,
      "unit": "кг",
-     "disc": 17,
+     "disc": 29,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1490,
+     "price": 990,
      "unit": "кг",
-     "disc": 25,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
-    },
-    {
-     "price": null,
-     "unit": null,
      "disc": 50,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 4190,
+     "unit": "кг",
+     "disc": 0,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
+    },
+    {
+     "price": null,
+     "unit": null,
+     "disc": 70,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -381,7 +381,7 @@
      "per_piece": null,
      "last": "2026-12-15",
      "next": "2027-01-15",
-     "days": 28
+     "days": 27
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%92%D0%B5%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%20%D0%B4.4"
@@ -399,8 +399,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -413,14 +413,14 @@
    "metro": "ВДНХ",
    "blocks": [
     {
-     "price": 1990,
+     "price": 1590,
      "unit": "кг",
-     "disc": 0,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -433,14 +433,14 @@
    "metro": "Варшавская",
    "blocks": [
     {
-     "price": 1590,
+     "price": 1390,
      "unit": "кг",
-     "disc": 20,
+     "disc": 26,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -459,8 +459,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -481,7 +481,7 @@
      "per_piece": null,
      "last": "2026-11-21",
      "next": "2026-12-21",
-     "days": 3
+     "days": 2
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%20%D0%B4.25"
@@ -499,8 +499,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -519,8 +519,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -533,14 +533,14 @@
    "metro": "Кузьминки",
    "blocks": [
     {
-     "price": 1990,
+     "price": 1390,
      "unit": "кг",
-     "disc": 20,
+     "disc": 30,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -555,12 +555,12 @@
     {
      "price": 2990,
      "unit": "кг",
-     "disc": 25,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -575,13 +575,13 @@
     {
      "price": null,
      "unit": null,
-     "disc": 70,
+     "disc": 80,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-11-22",
      "next": "2026-12-22",
-     "days": 4
+     "days": 3
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2C%2039"
@@ -601,18 +601,18 @@
      "per_piece": null,
      "last": "2026-12-15",
      "next": "2027-01-15",
-     "days": 28
+     "days": 27
     },
     {
-     "price": 890,
+     "price": 490,
      "unit": "кг",
-     "disc": 79,
+     "disc": 88,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
      "last": "2026-11-20",
      "next": "2026-12-20",
-     "days": 2
+     "days": 1
     },
     {
      "price": 1590,
@@ -621,8 +621,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -632,8 +632,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -643,8 +643,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -663,8 +663,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -683,8 +683,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -705,7 +705,7 @@
      "per_piece": null,
      "last": "2026-12-15",
      "next": "2027-01-15",
-     "days": 28
+     "days": 27
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%20%D0%B4.37/18"
@@ -717,69 +717,69 @@
    "metro": "Новокосино",
    "blocks": [
     {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 13,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
      "price": 3990,
      "unit": "кг",
      "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
-     "price": 590,
+     "price": 990,
      "unit": "кг",
-     "disc": 85,
+     "disc": 34,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
     },
     {
      "price": 1490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 25,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1990,
+     "price": 3990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 4990,
+     "price": 2490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 2990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -798,8 +798,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -812,25 +812,47 @@
    "metro": "Новые Черёмушки",
    "blocks": [
     {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 990,
+     "unit": "кг",
+     "disc": 34,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
      "price": 4190,
      "unit": "кг",
      "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
      "price": 1490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 25,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -838,54 +860,32 @@
      "unit": "кг",
      "disc": 88,
      "est_price": null,
-     "mode": "live",
+     "mode": "est",
      "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
-    },
-    {
-     "price": 1990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 490,
-     "unit": "кг",
-     "disc": 88,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": null,
      "unit": null,
-     "disc": 40,
+     "disc": 50,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 3490,
+     "price": 2990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -898,25 +898,25 @@
    "metro": "Окружная",
    "blocks": [
     {
-     "price": 2290,
+     "price": 1790,
      "unit": "кг",
-     "disc": 18,
+     "disc": 36,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 790,
      "unit": "кг",
-     "disc": 39,
+     "disc": 20,
      "est_price": null,
      "mode": "est",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -929,14 +929,14 @@
    "metro": "Октябрьское Поле",
    "blocks": [
     {
-     "price": 1190,
+     "price": 990,
      "unit": "кг",
-     "disc": 25,
+     "disc": 38,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -949,80 +949,80 @@
    "metro": "Отрадное",
    "blocks": [
     {
-     "price": 590,
-     "unit": "кг",
-     "disc": 40,
+     "price": null,
+     "unit": "шт",
+     "disc": null,
      "est_price": null,
      "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 2390,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 4190,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 3590,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "per_piece": 100,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 1790,
      "unit": "кг",
-     "disc": 0,
+     "disc": 25,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 3590,
      "unit": "кг",
-     "disc": 0,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2390,
+     "price": 2990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 1490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 2490,
+     "unit": "кг",
+     "disc": 31,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 1790,
+     "unit": "кг",
+     "disc": 25,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1041,8 +1041,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1055,58 +1055,58 @@
    "metro": "Пражская",
    "blocks": [
     {
-     "price": 1990,
+     "price": 1590,
      "unit": "кг",
-     "disc": 0,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2790,
+     "price": 2390,
      "unit": "кг",
-     "disc": 0,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 3190,
+     "price": 2990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 6,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 490,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
-    },
-    {
-     "price": 4990,
+     "price": 3490,
      "unit": "кг",
      "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
+    },
+    {
+     "price": 4490,
+     "unit": "кг",
+     "disc": 10,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1116,19 +1116,19 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1190,
+     "price": 790,
      "unit": "кг",
-     "disc": 0,
+     "disc": 34,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1145,11 +1145,11 @@
      "unit": "кг",
      "disc": 0,
      "est_price": null,
-     "mode": "live",
+     "mode": "est",
      "per_piece": null,
      "last": "2026-12-16",
      "next": "2027-01-16",
-     "days": 29
+     "days": 28
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%92%D0%B5%D1%80%D0%BD%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B4.39"
@@ -1169,7 +1169,7 @@
      "per_piece": null,
      "last": "2026-12-17",
      "next": "2027-01-17",
-     "days": 30
+     "days": 29
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9D%D0%B0%D1%85%D0%B8%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%B4.46"
@@ -1181,47 +1181,25 @@
    "metro": "Речной вокзал",
    "blocks": [
     {
-     "price": 2990,
+     "price": 2490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1490,
+     "price": 990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 34,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
-    },
-    {
-     "price": 3490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1231,8 +1209,30 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
+    },
+    {
+     "price": 2990,
+     "unit": "кг",
+     "disc": 14,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1245,69 +1245,69 @@
    "metro": "Савёловская",
    "blocks": [
     {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
      "price": 4190,
      "unit": "кг",
      "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
-     "price": 590,
+     "price": 1990,
      "unit": "кг",
-     "disc": 86,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
     },
     {
      "price": 2490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2990,
+     "price": 990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 34,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 1490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": null,
      "unit": null,
-     "disc": 60,
+     "disc": 70,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1328,7 +1328,7 @@
      "per_piece": null,
      "last": "2026-12-15",
      "next": "2027-01-15",
-     "days": 28
+     "days": 27
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A1%D0%BE%D0%BB%D0%BD%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2021"
@@ -1342,12 +1342,12 @@
     {
      "price": null,
      "unit": null,
-     "disc": 60,
+     "disc": 70,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1360,70 +1360,70 @@
    "metro": "Сходненская",
    "blocks": [
     {
+     "price": 2990,
+     "unit": "кг",
+     "disc": 14,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
      "price": 3490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 3390,
-     "unit": "кг",
-     "disc": 19,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 1990,
-     "unit": "кг",
-     "disc": 20,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 1490,
      "unit": "кг",
+     "disc": 40,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 990,
+     "unit": "кг",
+     "disc": 34,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 4190,
+     "unit": "кг",
      "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
      "price": null,
      "unit": null,
-     "disc": 80,
+     "disc": null,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A1%D1%85%D0%BE%D0%B4%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2C%20%D0%B4.35%D0%BA1"
@@ -1441,8 +1441,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1450,11 +1450,11 @@
      "unit": "кг",
      "disc": 0,
      "est_price": null,
-     "mode": "est",
+     "mode": "live",
      "per_piece": null,
      "last": "2026-12-17",
      "next": "2027-01-17",
-     "days": 30
+     "days": 29
     },
     {
      "price": 2990,
@@ -1463,8 +1463,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1474,8 +1474,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1485,8 +1485,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1496,8 +1496,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1516,8 +1516,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1530,58 +1530,58 @@
    "metro": "Тимирязевская",
    "blocks": [
     {
-     "price": 2490,
+     "price": 1990,
      "unit": "кг",
-     "disc": 17,
+     "disc": 33,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 2490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 40,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 1990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 4990,
+     "price": null,
+     "unit": "шт",
+     "disc": null,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": 100,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 1490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 25,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 4490,
+     "unit": "кг",
+     "disc": 10,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1600,8 +1600,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1614,14 +1614,25 @@
    "metro": "Тушинская",
    "blocks": [
     {
-     "price": 2990,
+     "price": 2490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 2990,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1631,63 +1642,52 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
-     "price": 290,
+     "price": 690,
      "unit": "кг",
-     "disc": 92,
+     "disc": 30,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
     },
     {
      "price": 990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 34,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1490,
+     "price": 1990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 33,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2990,
+     "price": 1990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 20,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 2490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1700,80 +1700,80 @@
    "metro": "Тёплый стан",
    "blocks": [
     {
-     "price": 990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 742,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 1990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 1492,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 1868,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 690,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 518,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 3490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 2618,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 2990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 2242,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
-     "price": 4990,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
+     "price": null,
+     "unit": null,
+     "disc": 25,
+     "est_price": 3742,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1792,8 +1792,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1806,25 +1806,25 @@
    "metro": "Чертановская",
    "blocks": [
     {
-     "price": 2990,
+     "price": 2490,
      "unit": "кг",
-     "disc": 14,
+     "disc": 17,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
      "price": 3490,
      "unit": "кг",
-     "disc": 22,
+     "disc": 0,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1837,47 +1837,25 @@
    "metro": "Щёлковская",
    "blocks": [
     {
+     "price": 2490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
      "price": 2990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 3490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-20",
-     "next": "2026-12-20",
-     "days": 2
-    },
-    {
-     "price": 1490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1885,10 +1863,32 @@
      "unit": "кг",
      "disc": 0,
      "est_price": null,
+     "mode": "est",
+     "per_piece": null,
+     "last": "2026-11-20",
+     "next": "2026-12-20",
+     "days": 1
+    },
+    {
+     "price": 990,
+     "unit": "кг",
+     "disc": 34,
+     "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -1901,15 +1901,59 @@
    "metro": "Электрозаводская",
    "blocks": [
     {
-     "price": 3490,
+     "price": 2990,
      "unit": "кг",
-     "disc": 0,
+     "disc": 14,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
+    },
+    {
+     "price": 3490,
+     "unit": "кг",
+     "disc": 17,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 990,
+     "unit": "кг",
+     "disc": 34,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": 1490,
+     "unit": "кг",
+     "disc": 40,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-15",
+     "next": "2027-01-15",
+     "days": 27
+    },
+    {
+     "price": null,
+     "unit": null,
+     "disc": null,
+     "est_price": null,
+     "mode": "live",
+     "per_piece": null,
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     },
     {
      "price": 4190,
@@ -1918,53 +1962,9 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 1490,
-     "unit": "кг",
-     "disc": 0,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": 1990,
-     "unit": "кг",
-     "disc": 20,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
-     "days": 27
-    },
-    {
-     "price": null,
-     "unit": null,
-     "disc": 80,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
-    },
-    {
-     "price": 590,
-     "unit": "кг",
-     "disc": 86,
-     "est_price": null,
-     "mode": "live",
-     "per_piece": null,
-     "last": "2026-11-19",
-     "next": "2026-12-19",
-     "days": 1
+     "last": "2026-12-19",
+     "next": "2027-01-19",
+     "days": 31
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2028"
@@ -1982,8 +1982,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     },
     {
@@ -1993,8 +1993,8 @@
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -2007,14 +2007,14 @@
    "metro": "Юго-Западная",
    "blocks": [
     {
-     "price": 2590,
+     "price": 2190,
      "unit": "кг",
-     "disc": 13,
+     "disc": 27,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
@@ -2027,14 +2027,14 @@
    "metro": "Ясенево",
    "blocks": [
     {
-     "price": 2390,
+     "price": 1690,
      "unit": "кг",
-     "disc": 20,
+     "disc": 29,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-14",
-     "next": "2027-01-14",
+     "last": "2026-12-15",
+     "next": "2027-01-15",
      "days": 27
     }
    ],
