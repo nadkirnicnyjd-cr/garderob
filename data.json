@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:27",
+ "updated": "2026-12-30T20:37",
  "stores": [
   {
    "url": "https://s-garderob.ru/moskva/masterkova_4/",
@@ -229,15 +229,15 @@
    "metro": "Бауманская",
    "blocks": [
     {
-     "price": 4190,
+     "price": 3490,
      "unit": "кг",
-     "disc": 0,
+     "disc": 13,
      "est_price": null,
      "mode": "live",
      "per_piece": null,
-     "last": "2026-12-29",
-     "next": "2027-01-29",
-     "days": 30
+     "last": "2026-12-26",
+     "next": "2027-01-26",
+     "days": 27
     }
    ],
    "map": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%20%D0%B4.15%2C%20%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%202"
